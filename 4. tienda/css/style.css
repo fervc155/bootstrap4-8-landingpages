@@ -1,0 +1,148 @@
+
+/* GLOBALS */
+
+:root {
+    --fuentePrimaria: 'Playfair Display', serif;
+    --fuenteSecundaria: 'Raleway', sans-serif;
+    --primario: #037bc0;
+    --secundario: #8cbc00;
+}
+
+
+h2
+{
+	font-size: 2rem;
+}
+
+
+
+.bg-primary
+{
+	background-color: var(--primario) !important;
+}
+.imagen-bg
+{
+	background-repeat: no-repeat;
+	background-position: center center;
+	-webkit-background-size: cover;
+	background-size: cover;
+
+}
+
+/* HEADER */
+
+.titulo
+{
+	font-style: 'Playfair Display', serif;
+
+}
+
+
+.titulo span
+{
+	color :var(--primario);
+}
+
+
+.nav-link
+{
+	color: black !important;
+}
+
+.navbar
+{
+	border-top: 1px solid #e1e1e1;
+	border-bottom: 1px solid #e1e1e1;
+}
+
+
+
+/* IMAGEN PRINCIPAL */
+
+
+
+.imagen-principal
+{
+		background-image: url(../img/principal.jpg);
+		height: 35rem;
+}
+
+
+
+/* CATEGORIAS */
+
+
+
+.categorias a
+{
+	font-family: 'Raleway',sans-serif;
+	font-weight: 400;
+	font-size: 2rem;
+	color: black !important;
+
+
+}
+
+
+
+
+/* NOSOTROS */
+
+.sobre-nosotros,
+.imagen-nosotros
+{
+	min-height: 35rem;
+
+}
+
+.imagen-nosotros
+{
+	background-image: url(../img/nosotros.jpg);
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* CARRITO */
+
+
+
+.info-producto .precio
+{
+	font-size: 1.8rem;
+}
+
+
+.info-producto .btn-success
+{
+	background-color: var(--secundario) !important;
+	border-color: var(--secundario) !important;
+}
+
+
+
+
+
+
+/* footer */
+
+
+
+footer.footer
+{
+	border-top: 1px solid #c1c1c1;
+}
+
+
+footer .nav-link
+{
+	color: #666 !important;
+}

@@ -1,0 +1,270 @@
+body
+{
+	font-family:'Montserrat' sans-serif;
+}
+
+.bg-danger
+{
+	background-color: #f53756!important;
+}
+.bg-success
+{
+	background-color: #4cb8b3 !important;
+}
+
+.bg-warning
+{
+	background-color: #fef46d !important;
+}
+
+.bg-secondary
+{
+	background-color: #752f97 !important;
+}
+
+
+/*
+NAVEGACION 
+ */
+
+.fixed-top
+{
+	transition: all 0.3s ease;
+}
+ .fixed-top.bg-success
+ {
+
+
+ -webkit-box-shadow: 0px 4px 17px 0px rgba(0,59,0,0.5);
+-moz-box-shadow: 0px 4px 17px 0px rgba(0,59,0,0.5);
+box-shadow: 0px 4px 17px 0px rgba(0,59,0,0.5);	
+ }
+
+.navbar-brand
+{
+	font-size: 1.8rem;
+	font-weight: 400;
+}
+.navbar-brand span
+{
+	font-weight: 700;
+}
+
+
+.fixed-top .nav-link
+{
+	color: white !important;
+}
+
+
+
+.fixed-top .active
+{
+
+	background-color: #692A8A !important;
+ /* VIDEO */
+}
+
+
+
+.embed-responsive
+{
+	position: relative;
+	background-image: url(../img/banda.jpg);
+	background-position: center center;
+	height: 80vh;
+}
+
+.embed-responsive::after
+{
+	content: '';
+	display: block;
+	position: absolute;
+	top: 0;
+	height: 100%;
+	width: 100%;
+/* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#af2325+0,7db9e8+100&0.63+1,0+100 */
+background: -moz-linear-gradient(-45deg,  rgba(175,35,37,0.63) 0%, rgba(175,37,39,0.63) 1%, rgba(125,185,232,0) 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(-45deg,  rgba(175,35,37,0.63) 0%,rgba(175,37,39,0.63) 1%,rgba(125,185,232,0) 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(135deg,  rgba(175,35,37,0.63) 0%,rgba(175,37,39,0.63) 1%,rgba(125,185,232,0) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a1af2325', endColorstr='#007db9e8',GradientType=1 ); /* IE6-9 fallback on horizontal gradient */
+
+}
+
+@media (min-width: 992px )
+{
+	.embed-responsive
+	{
+		background-image: unset;
+		height: auto;
+	}
+}
+.informacion-concierto
+{
+	position: absolute;
+	top: 20%;
+	z-index: 100;
+}
+
+
+
+
+
+@media (min-width: 992px)
+{
+	.informacion-concierto
+	{
+		top: 35%;
+	}
+
+	.informacion-concierto h1
+	{
+		top: 35%;
+	}
+	
+
+}
+
+
+
+.informacion-concierto h1 span,
+.informacion-concierto p
+{
+	font-weight: 700;
+	-webkit-box-shadow: 5px 3px 14px -2px rgba(0,0,0,0.75);
+-moz-box-shadow: 5px 3px 14px -2px rgba(0,0,0,0.75);
+box-shadow: 5px 3px 14px -2px rgba(0,0,0,0.75);
+}
+
+.text-dark
+{
+	color: #f53756 !important; 
+}
+
+
+.informacion-concierto p
+{
+	font-size: 2rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*  FESTIVAL */
+
+
+.sobre-festival .text-dark
+{
+	color: #f53756 !important;
+	font-weight: 700;
+}
+
+
+
+
+
+/* LINE UP */
+
+
+.separador::after
+{
+	content:'';
+	display: block;
+	height: 120px;
+	width: 300px;
+	background-repeat: no-repeat;
+	background-position: center center;
+	-webkit-background-size: 120px;
+	background-size: 120px;
+	margin: 0 auto;
+}
+
+
+.rock::after
+{
+	background-image: url(../img/guitarra.png);
+}
+
+.dj::after
+{
+	background-image: url(../img/dj.png);
+}
+
+
+
+
+.horario.bg-warning li:nth-child(2n)
+{
+	background-color: #eae05b !important;
+} 
+
+
+
+.horario.bg-success li:nth-child(2n)
+{
+	background-color: #3ca8a2 !important;
+} 
+
+
+/*  CONTADOR */
+
+
+
+.fecha
+{
+	font-size: 2.8rem;
+}
+
+.fecha span
+{
+	font-weight: 700;
+}
+
+
+.fecha span::after
+{
+	content: ' -';
+
+}
+
+
+
+.fecha span:last-child::after
+{
+	display: none;
+}
+
+
+
+/*  BOLETOS */
+
+
+.boletos .precio
+{
+	font-size: 2rem;
+}
+
+
+.boletos .active
+{
+	background-color: #692A8A;
+	border-color: none !important
+}
+
+
+
+.list-group-item-success
+{
+	background-color: #4CACA6 !important;
+}

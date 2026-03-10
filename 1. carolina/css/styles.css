@@ -1,0 +1,456 @@
+body {
+     background-color: #f8f8f8;
+}
+
+.color-white
+{
+     color:white !important;
+}
+
+.color-black
+{
+     color:black !important;
+}
+.encabezado
+{
+     font-size: 2.4rem;
+     font-family: 'Lato', sans-serif;
+     color: black;
+     line-height: 2.4rem;
+     
+}
+
+.encabezado span
+{
+     font-size: 3.8rem;
+     font-family: 'Italianno', cursive;
+     color:#e082a8;
+}
+/** Sociales **/
+.sociales ul {
+     list-style: none;
+     margin:0;
+     padding:0;
+ }
+ .sociales ul li {
+     position: relative;
+     display: inline-block;
+ }
+ .sociales ul li a::before {
+     font-family: 'FontAwesome';
+     display: inline-block;
+     vertical-align: top;
+     padding: 0.4rem;
+     content: '\f08e';
+     -webkit-font-smoothing: antialiased;
+     font-size: 2rem;
+     color: #e082a8;
+ }
+
+ .sociales ul li a[href*="facebook.com"]::before{
+     content: '\f230';
+ }
+ .sociales ul li a[href*="twitter.com"]::before{
+     content: '\f081';
+ }
+ .sociales ul li a[href*="instagram.com"]::before{
+     content: '\f16d';
+ }
+ .sociales ul li a[href*="pinterest.com"]::before{
+     content: '\f0d2';
+ }
+ .sociales ul li a[href*="youtube.com"]::before{
+     content: '\f16a';
+ }
+
+
+ /** NAVEGACION **/
+ .navegacion {
+      background-color: #8ed3cc;
+ }
+ .navbar-light .navbar-toggler{
+      background-color: #ffffff;
+ }
+ .navbar-light .navbar-brand,
+ .navbar-light .navbar-brand:hover {
+      color: #ffffff;
+ }
+
+ .nav-principal {
+      background-image: url(../img/border_horizontal.png),
+                         url(../img/border_horizontal.png);
+     background-repeat: repeat-x;
+     background-position: 0px 2px, 0px calc(100%/10*9.5);
+ }
+
+
+ .nav-link {
+      color: #ffffff;
+      font-size: 1.4rem;
+     transition: all .2s ease-in-out;
+     font-family: 'Raleway', sans-serif;
+ }
+
+ .nav-link:hover {
+      background-color: #bde8dd;
+      color: #000000;
+ }
+
+
+/** CAROUSEL **/
+
+
+.carousel-caption h3
+{
+     font-family: 'Raleway', sans-serif;
+     font-size: 2rem;
+     font-weight: 900;
+     color: white;
+}
+
+
+
+/** SECCTION **/
+
+
+section.nuevo-sitio p
+{
+     font-family: 'Lato', sans-serif;
+     color: #979797;
+     font-size: 1.6rem;
+
+    
+}
+
+
+
+
+/***imagen servicio ******/
+
+.imagen-servicio img
+{
+     border:6px solid white;
+}
+
+.servicio-info
+{
+     background-color: white;
+     margin-top: -5rem;
+
+}
+
+
+
+.servicio-info .btn-primary
+{
+     border-radius: 0;
+     background-color:#e082a2;
+     border:none;
+     
+
+
+
+}
+
+
+.imagen-servicio img{
+    border: 6px solid white;
+    transition: all .2s ease;
+    -webkit-transition:  all .2s ease;
+
+
+}
+
+
+.imagen-servicio img:hover
+{
+    transform: scale(1.2) rotate(10deg);
+}
+
+
+/*** HORARIO ***/
+
+
+.horario
+{
+     background-color: #8ed3cc;
+     color: white;
+}
+
+
+.horario h2
+{
+     font-size: 2.2rem;
+     font-family: 'Lato', sans-serif;
+}
+
+
+
+.horario .table
+{
+     border:2px solid #e082a8;
+}
+
+
+
+.horario .table thead
+{
+     background-color: #e082a8;
+}
+
+
+.horario .table td,
+.horario .table thead th
+{
+     border:none;
+}
+
+
+.horario .table tbody tr td
+{
+     padding: .35rem;
+     font-family: 'Lato', sans-serif;
+     font-size: 1.2rem;
+}
+
+
+.bg-horario 
+{
+     background-image: url(../img/bg_horarios.jpg);
+     background-repeat: no-repeat;
+     background-position: center center;
+     min-height: 400px;
+}
+
+
+
+.productos .card
+{
+
+     border:none;
+
+     transition: all 0.2s ease;
+}
+
+.productos .card a
+{
+     color:white;
+}
+
+.productos .card
+{
+     color:#e082a8 !important;
+     font-size: 1.2rem;
+     font-family: 'Lato', sans-serif;
+}
+
+
+.productos .card p
+{
+     font-size: 0.8rem;
+}
+
+.productos .card .precio
+{
+     font-size: 1.6rem;
+     color: #979797;
+}
+
+
+.productos .card a:hover
+{
+     text-decoration: none;
+}
+
+
+.productos .card:hover
+{
+     transform: scale(1.2);
+     z-index: 20;
+    box-shadow: 0px 6px 23px -4px rgba(224,130,168,0.8);
+}
+
+
+
+
+/* CITAS */ 
+
+
+.citas
+{
+     background-image: url(../img/bg_citas.jpg);
+     background-repeat: no-repeat;
+     background-position: center center;
+     background-attachment: fixed;
+     color:white;
+
+}
+
+
+@media (min-width: 992px)
+{
+     .citas
+     {
+          -webkit-background-size: cover;
+          background-size: cover;
+
+
+     }
+
+     .citas h3
+     {
+          font-size: 3.5rem;
+          font-family: 'Lato', sans-serif;
+
+     }
+
+     .citas p
+     {
+          font-size:  1.2rem;
+          line-height: 2.6rem;
+
+     }
+
+     .citas .btn-primary,
+     .btn-primary
+     {
+            background-color: #8ed3cc;
+          border:0;
+          padding: 1rem 5rem;
+          border-radius: 0;
+          font-family: 'Lato', sans-serif;
+          font-size: 1.2rem;
+
+     }
+
+     .btn-primary:hover
+     {
+          background-color:  #03d3cc;
+     }
+
+}
+
+
+/* FOOTER
+ */
+
+
+
+.copyrigth
+{
+     font-size: 0.8rem;
+     color: #979797;
+}
+
+
+
+/*HERO*/
+
+
+.hero
+{
+     position: relative;
+}
+
+.hero h2
+{
+     position: absolute;
+     bottom: 2rem;
+     right: 0;
+     background-color:  #8ed3cc; 
+     
+     font-family: 'Raleway',sans-serif;
+     color: white;
+     font-weight: 900;
+     font-size: 2.8rem;    
+}
+
+
+.contenido-principal p
+{
+     font-size: 1.2rem;
+     line-height: 2.2rem;
+     font-family: 'Lato', sans-serif;
+}
+
+
+aside
+{
+     color: white;
+     background-color: #8ED3CC;
+}
+
+
+
+
+
+/* SERVICIOS */
+
+
+
+#servicios .card-header
+{
+     background-color: #e082a8;
+     padding: 0 1.25rem;
+
+}
+
+
+#servicios .card-header .btn-link
+{
+     color: white;
+     font-family: 'Lato', sans-serif;
+     font-size: 1.6rem;
+
+}
+
+
+#servicios .card-body
+{
+     font-size: 1.3rem;
+}
+
+
+
+/* cupon*/
+.cupon {
+     border: 3px dashed #ffffff;
+     font-family: 'Lato', sans-serif;
+}
+.cupon .display-4 {
+     font-size: 2rem;
+}
+.cupon p {
+     font-size: 1.2rem;
+}
+
+
+
+/* PRODUCTOS **/
+
+@media (min-width: 576px) {
+     .card-columns {
+          -webkit-column-count: 2;
+          -moz-column-count: 2;
+          column-count: 2;
+          -webkit-column-gap: 1.25rem;
+          -moz-column-gap: 1.25rem;
+          column-gap: 1.25rem;
+      }
+}
+@media (min-width: 992px) {
+     .card-columns {
+          -webkit-column-count: 4;
+          -moz-column-count: 4;
+          column-count: 4;
+      }
+}
+
+
+/*CONTACTO*/
+
+.formulario-contacto
+{
+     background-color: white;
+     border: 2px solid gray;
+}

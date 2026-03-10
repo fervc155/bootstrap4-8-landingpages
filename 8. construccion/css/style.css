@@ -1,0 +1,166 @@
+body {
+    font-family: 'Raleway', sans-serif;
+}
+
+
+h1,h2,h3,h4,h5,h6
+{
+	font-weight: 900;
+
+}
+h1,h2
+{
+
+		font-size: 3rem;
+}
+
+h3
+{
+	font-size: 2.5rem;
+}
+
+.header
+{
+	height: 40rem;
+	background-image: url(../img/superior.jpg);
+	-webkit-background-size: cover;
+	background-size: cover;
+	background-position: bottom center;
+
+}
+
+
+.navbar-toggler
+{
+	background-color: white !important;
+}
+
+
+.nombre-sitio
+{
+	font-size: 2.4rem;
+	font-weight: 300;
+
+}
+
+
+.nombre-sitio span
+{
+	font-weight: 900;
+}
+
+
+.nav-link
+{
+	color: white !important;
+}
+
+
+
+
+
+
+
+@media (min-width: 992px)
+{
+	.header .nav-link::before
+	{
+		content: '|';
+		margin-right: 1.5rem;
+
+	}
+
+	.header .nav-link:first-child::before
+	{
+		display: none;
+
+	}
+}
+
+
+
+
+
+.telefono::before
+{
+	background-image: url(../img/icono_telefono.png);
+	content: '';
+	display: inline-block;
+	height: 1.5rem;
+	width: 1.5rem;
+	background-repeat: no-repeat;
+	background-position: center center;
+	margin-right: 1rem;
+}
+
+
+/* nosoros */
+
+
+.bg-light
+{
+	background-color: white !important;
+}
+
+.sobre-nosotros-bg
+{
+	min-height: 44rem;
+	background-image: url(../img/nosotros.jpg);
+	background-repeat: no-repeat;
+	background-position: bottom left;
+
+}
+
+
+@media (min-width: 992px)
+{
+	.sobre-nosotros-bg
+	{
+		min-height: 33rem;
+
+	}
+}
+
+
+
+
+/* modelos */
+
+
+.modelo
+{
+	background-repeat: no-repeat;
+	min-height: 40rem;
+}
+
+
+@media (min-width: 768px)
+{
+	.modelo
+	{
+		min-width: 30rem;
+	}
+
+}
+
+
+
+.basico
+{
+	background-image: url(../img/modelo_basico.jpg);
+	background-position: top right;
+}
+
+
+.premiere
+{
+	background-image: url(../img/modelo_premier.jpg);
+	background-position: top right;
+}
+
+
+.elite
+{
+	background-image: url(../img/modelo_elite.jpg);
+	background-position: top left;
+}
